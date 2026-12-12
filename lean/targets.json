@@ -31,8 +31,8 @@
         "locator": "MathWorld, “Mersenne Prime,” paragraph beginning “It has been conjectured that there exist an infinite number of Mersenne primes.”",
         "path": "README.md",
         "prior_credit": "Eric W. Weisstein authored the cited MathWorld account. The first proposer and the year of the conjecture are unverified. Marin Mersenne's 1644 preface records a separate claim about a finite range of exponents. The standard correspondence with even perfect numbers is due to Euclid and Euler.",
-        "revision": "751af9d3f9fe89b0829a324bedf933fd4e6ce518",
-        "sha256": "7f697883f2bbe59a3bdd4e553b95d38cf0ae3f3f594b545bbe3e05a1784b83eb"
+        "revision": "a7eef956283a38ee1f520f5eaebd29bebd782af1",
+        "sha256": "65b7eb4f0b73e46f12495969f91aaf4e7d476a51cf3749d727a00b2714857ab6"
       },
       "state": "preparing",
       "target_digest": "a224f16776ba4a46a3dfda08d007f974c3f59179650c76424c1b21807220b32a"

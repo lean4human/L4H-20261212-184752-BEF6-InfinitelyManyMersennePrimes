@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-184752-BEF6-InfinitelyManyMersennePrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a nonnegative integer $p$, let $M_p=2^p-1$. A Mersenne prime is a prime number of this form. Are there infinitely many Mersenne primes? Equivalently, for every nonnegative integer $N$, is there an exponent $p>N$ for which $M_p$ is prime?",
+          "title": "Are there infinitely many Mersenne primes?",
+          "value": "The Euclid–Euler theorem gives a bijection between Mersenne primes and even perfect numbers. A proof or disproof would also settle whether there are infinitely many even perfect numbers."
+        },
+        "zh": {
+          "statement": "对非负整数 $p$，令 $M_p=2^p-1$。形如 $M_p$ 的素数称为梅森素数。梅森素数是否有无穷多个？等价地，对每个非负整数 $N$，是否都存在指数 $p>N$，使得 $M_p$ 为素数？",
+          "title": "梅森素数是否有无穷多个？",
+          "value": "欧几里得–欧拉定理给出梅森素数与偶完全数之间的一一对应。证明或否证本命题也将回答偶完全数是否有无穷多个。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Eric W. Weisstein"
+        ],
+        "locator": "MathWorld, “Mersenne Prime,” paragraph beginning “It has been conjectured that there exist an infinite number of Mersenne primes.”",
+        "path": "README.md",
+        "prior_credit": "Eric W. Weisstein authored the cited MathWorld account. The first proposer and the year of the conjecture are unverified. Marin Mersenne's 1644 preface records a separate claim about a finite range of exponents. The standard correspondence with even perfect numbers is due to Euclid and Euler.",
+        "revision": "751af9d3f9fe89b0829a324bedf933fd4e6ce518",
+        "sha256": "7f697883f2bbe59a3bdd4e553b95d38cf0ae3f3f594b545bbe3e05a1784b83eb"
+      },
+      "state": "preparing",
+      "target_digest": "a224f16776ba4a46a3dfda08d007f974c3f59179650c76424c1b21807220b32a"
+    }
+  }
 }

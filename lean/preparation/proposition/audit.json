@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At p = 0 and p = 1 the values are 0 and 1, which both fail Nat.Prime. At p = 2 the value is 3 and satisfies Nat.Prime.",
+      "clause": "en-mersenne-prime-definition",
+      "conclusion": "An exponent belongs to the set exactly when its corresponding value M_p is a Mersenne prime in Weisstein's definition.",
+      "definitions": "The natural power 2 ^ p gives 2 raised to p, and natural subtraction by one agrees with ordinary subtraction here because 2 ^ p is at least one for every p. Nat.Prime tests the resulting natural number.",
+      "dependencies": "Mathlib supplies natural power and subtraction and the predicate Nat.Prime. The expansion of the arithmetic expression agrees with the fixed comparator's mersenne notation.",
+      "hypotheses": "Membership requires primality of the value 2 ^ p - 1, with p of type ℕ. The expression therefore uses every natural exponent as a candidate.",
+      "nonvacuity": "The exponent p = 2 gives the prime 3, and the exponent p = 11 gives the composite 2047 = 23 × 89 even though 11 is prime.",
+      "quantifiers": "The definition is evaluated for each natural exponent p bound by the surrounding set comprehension.",
+      "scope_and_credit": "This definition captures the formula and primality condition in the opening paragraph of Weisstein's MathWorld account.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At p = 0 and p = 1 the values are 0 and 1, which both fail Nat.Prime. At p = 2 the value is 3 and satisfies Nat.Prime.",
+      "clause": "zh-mersenne-prime-definition",
+      "conclusion": "An exponent belongs to the set exactly when its corresponding value M_p is a Mersenne prime in Weisstein's definition.",
+      "definitions": "The natural power 2 ^ p gives 2 raised to p, and natural subtraction by one agrees with ordinary subtraction here because 2 ^ p is at least one for every p. Nat.Prime tests the resulting natural number.",
+      "dependencies": "Mathlib supplies natural power and subtraction and the predicate Nat.Prime. The expansion of the arithmetic expression agrees with the fixed comparator's mersenne notation.",
+      "hypotheses": "Membership requires primality of the value 2 ^ p - 1, with p of type ℕ. The expression therefore uses every natural exponent as a candidate.",
+      "nonvacuity": "The exponent p = 2 gives the prime 3, and the exponent p = 11 gives the composite 2047 = 23 × 89 even though 11 is prime.",
+      "quantifiers": "The definition is evaluated for each natural exponent p bound by the surrounding set comprehension.",
+      "scope_and_credit": "This definition captures the formula and primality condition in the opening paragraph of Weisstein's MathWorld account.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero and one remain in the exponent domain and fail the primality filter, while two remains in the domain and passes the filter.",
+      "clause": "en-natural-exponent-domain",
+      "conclusion": "The chosen domain represents every potential Mersenne-prime exponent and retains the prime-exponent restriction as a consequence of membership.",
+      "definitions": "The type ℕ represents exactly the natural numbers described by the displayed set beginning with zero.",
+      "dependencies": "Lean's natural numbers provide the domain, and Mathlib's Nat.Prime supplies the arithmetic condition used to filter it.",
+      "hypotheses": "There is no additional hypothesis about p outside the membership predicate. When p = r s with r, s > 1, the factor 2 ^ r - 1 is a proper divisor of 2 ^ p - 1, so excluding composites follows from the value-primality condition.",
+      "nonvacuity": "The natural domain includes exponents yielding primes and exponents yielding composites. The positive instances p = 2 and p = 3 already give distinct output primes.",
+      "quantifiers": "The binder p : ℕ ranges over every nonnegative integer in the set comprehension, including zero.",
+      "scope_and_credit": "The natural domain expresses the exponents in Weisstein's account and in the fixed Formal Conjectures declaration, while the primality filter handles the extra boundary values.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero and one remain in the exponent domain and fail the primality filter, while two remains in the domain and passes the filter.",
+      "clause": "zh-natural-exponent-domain",
+      "conclusion": "The chosen domain represents every potential Mersenne-prime exponent and retains the prime-exponent restriction as a consequence of membership.",
+      "definitions": "The type ℕ represents exactly the natural numbers described by the displayed set beginning with zero.",
+      "dependencies": "Lean's natural numbers provide the domain, and Mathlib's Nat.Prime supplies the arithmetic condition used to filter it.",
+      "hypotheses": "There is no additional hypothesis about p outside the membership predicate. When p = r s with r, s > 1, the factor 2 ^ r - 1 is a proper divisor of 2 ^ p - 1, so excluding composites follows from the value-primality condition.",
+      "nonvacuity": "The natural domain includes exponents yielding primes and exponents yielding composites. The positive instances p = 2 and p = 3 already give distinct output primes.",
+      "quantifiers": "The binder p : ℕ ranges over every nonnegative integer in the set comprehension, including zero.",
+      "scope_and_credit": "The natural domain expresses the exponents in Weisstein's account and in the fixed Formal Conjectures declaration, while the primality filter handles the extra boundary values.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The values at exponents zero and one are excluded by primality, and exponent two yields the first prime value. Distinct exponents, including these smallest exponents, yield distinct values.",
+      "clause": "en-infinitude",
+      "conclusion": "The bijection between the selected exponents and their prime values transfers infinitude in both directions. A proof of the target settles the question affirmatively, and a proof of its negation settles it negatively.",
+      "definitions": "The function p ↦ 2 ^ p - 1 maps the selected set onto the set of Mersenne prime values and is strictly increasing on ℕ, so it is injective.",
+      "dependencies": "The frozen formula uses Mathlib's Set.Infinite and Nat.Prime. Correspondence with infinitude of prime values uses strict increase of powers of two and preservation of strict order on subtracting one from positive naturals.",
+      "hypotheses": "The sole membership condition on the natural exponent p is Nat.Prime (2 ^ p - 1). The source's necessary prime-exponent condition follows from that condition by factorization.",
+      "nonvacuity": "Known exponents 2, 3 and 5 show that the prime-valued set is inhabited. Its infinitude depends on the full sequence beyond every finite collection of known examples.",
+      "quantifiers": "Set.Infinite applies to the entire subset of ℕ selected by the primality predicate, with no upper bound on the candidate exponent.",
+      "scope_and_credit": "This clause captures the complete infinitude question attested by Weisstein and the Formal Conjectures authors. The historical proposer and year remain unverified.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The values at exponents zero and one are excluded by primality, and exponent two yields the first prime value. Distinct exponents, including these smallest exponents, yield distinct values.",
+      "clause": "zh-infinitude",
+      "conclusion": "The bijection between the selected exponents and their prime values transfers infinitude in both directions. A proof of the target settles the question affirmatively, and a proof of its negation settles it negatively.",
+      "definitions": "The function p ↦ 2 ^ p - 1 maps the selected set onto the set of Mersenne prime values and is strictly increasing on ℕ, so it is injective.",
+      "dependencies": "The frozen formula uses Mathlib's Set.Infinite and Nat.Prime. Correspondence with infinitude of prime values uses strict increase of powers of two and preservation of strict order on subtracting one from positive naturals.",
+      "hypotheses": "The sole membership condition on the natural exponent p is Nat.Prime (2 ^ p - 1). The source's necessary prime-exponent condition follows from that condition by factorization.",
+      "nonvacuity": "Known exponents 2, 3 and 5 show that the prime-valued set is inhabited. Its infinitude depends on the full sequence beyond every finite collection of known examples.",
+      "quantifiers": "Set.Infinite applies to the entire subset of ℕ selected by the primality predicate, with no upper bound on the candidate exponent.",
+      "scope_and_credit": "This clause captures the complete infinitude question attested by Weisstein and the Formal Conjectures authors. The historical proposer and year remain unverified.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At cutoff N = 0, exponent 2 is a valid witness. At cutoff N = 2, that same exponent fails the strict inequality and exponent 3 is a valid witness.",
+      "clause": "en-arbitrary-exponent-bound",
+      "conclusion": "An infinite subset of ℕ has a member above each N because the interval from zero to N is finite. Conversely, a finite subset has a natural upper bound, which would contradict the witness demanded above that bound.",
+      "definitions": "The Lean expression uses infinitude instead of spelling out the cutoff test. For subsets of ℕ, a cutoff test with strict inequality means unboundedness above.",
+      "dependencies": "The equivalence uses elementary order and finiteness of initial segments of ℕ, plus the same Mathlib primality predicate as the definition.",
+      "hypotheses": "The only condition on N is that it be a natural number. The witness p must satisfy the strict inequality and yield a prime value of 2 ^ p - 1.",
+      "nonvacuity": "There are actual witnesses for small cutoffs, including exponent 3 at N = 2. The quantifier still requires a witness at every larger cutoff, beyond any finite list of examples.",
+      "quantifiers": "The manuscript gives a universal natural cutoff N followed by an existential natural exponent p satisfying p > N and the primality condition.",
+      "scope_and_credit": "The manuscript supplies an equivalent bound formulation of the infinitude question attested by Weisstein. The quantification over all cutoffs preserves the full scope of the question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At cutoff N = 0, exponent 2 is a valid witness. At cutoff N = 2, that same exponent fails the strict inequality and exponent 3 is a valid witness.",
+      "clause": "zh-arbitrary-exponent-bound",
+      "conclusion": "An infinite subset of ℕ has a member above each N because the interval from zero to N is finite. Conversely, a finite subset has a natural upper bound, which would contradict the witness demanded above that bound.",
+      "definitions": "The Lean expression uses infinitude instead of spelling out the cutoff test. For subsets of ℕ, a cutoff test with strict inequality means unboundedness above.",
+      "dependencies": "The equivalence uses elementary order and finiteness of initial segments of ℕ, plus the same Mathlib primality predicate as the definition.",
+      "hypotheses": "The only condition on N is that it be a natural number. The witness p must satisfy the strict inequality and yield a prime value of 2 ^ p - 1.",
+      "nonvacuity": "There are actual witnesses for small cutoffs, including exponent 3 at N = 2. The quantifier still requires a witness at every larger cutoff, beyond any finite list of examples.",
+      "quantifiers": "The manuscript gives a universal natural cutoff N followed by an existential natural exponent p satisfying p > N and the primality condition.",
+      "scope_and_credit": "The manuscript supplies an equivalent bound formulation of the infinitude question attested by Weisstein. The quantification over all cutoffs preserves the full scope of the question.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "758600ed969b9ac0baec487394283845bc25f99b22e9608ed9b9a31c60e126af",
+  "repository": "lean4human/L4H-20261212-184752-BEF6-InfinitelyManyMersennePrimes",
+  "reviewer_operation": "site-review-TuvcMZyH8s6T3bRsJjolSegwRBndDlIYyZ5XOdGWNoo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The MathWorld article identifies Eric W. Weisstein as the author and records “It has been conjectured that there exist an infinite number of Mersenne primes.” after its density figure. Its opening definition and factorization argument support the natural-exponent formula and explain why a prime value forces a prime exponent. The strict increase of the formula bijects the qualifying exponents with the Mersenne prime values. A set of natural exponents is infinite exactly when it has a member above each natural cutoff, which accounts for the full English and Chinese statements. The source places Marin Mersenne's 1644 finite assertion in a separate historical paragraph and leaves the infinitude conjecture unattributed. The finite search and density discussion in the October 29, 2026 snapshot leave the question open in the cited evidence. The fixed Formal Conjectures declaration specifies the same closed proposition and has a sorry proof body.",
+  "source_digest": "65b7eb4f0b73e46f12495969f91aaf4e7d476a51cf3749d727a00b2714857ab6",
+  "target_id": "proposition"
+}

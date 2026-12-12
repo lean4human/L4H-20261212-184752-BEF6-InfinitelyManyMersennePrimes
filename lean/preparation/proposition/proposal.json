@@ -1,0 +1,117 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For a nonnegative integer $p$, let $M_p=2^p-1$. A Mersenne prime is a prime number of this form.",
+      "id": "en-mersenne-prime-definition",
+      "lean_fragment": "Nat.Prime (2 ^ p - 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "对非负整数 $p$，令 $M_p=2^p-1$。形如 $M_p$ 的素数称为梅森素数。",
+      "id": "zh-mersenne-prime-definition",
+      "lean_fragment": "Nat.Prime (2 ^ p - 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The exponent $p$ ranges over $\\mathbb{N}=\\{0,1,2,\\ldots\\}$.",
+      "id": "en-natural-exponent-domain",
+      "lean_fragment": "p : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "指数 $p$ 遍历自然数 $\\mathbb{N}=\\{0,1,2,\\ldots\\}$。",
+      "id": "zh-natural-exponent-domain",
+      "lean_fragment": "p : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Are there infinitely many Mersenne primes?",
+      "id": "en-infinitude",
+      "lean_fragment": "Set.Infinite {p : ℕ | Nat.Prime (2 ^ p - 1)}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "梅森素数是否有无穷多个？",
+      "id": "zh-infinitude",
+      "lean_fragment": "Set.Infinite {p : ℕ | Nat.Prime (2 ^ p - 1)}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Equivalently, for every nonnegative integer $N$, is there an exponent $p>N$ for which $M_p$ is prime?",
+      "id": "en-arbitrary-exponent-bound",
+      "lean_fragment": "Set.Infinite {p : ℕ | Nat.Prime (2 ^ p - 1)}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "等价地，对每个非负整数 $N$，是否都存在指数 $p>N$，使得 $M_p$ 为素数？",
+      "id": "zh-arbitrary-exponent-bound",
+      "lean_fragment": "Set.Infinite {p : ℕ | Nat.Prime (2 ^ p - 1)}",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-a7eef956283a38ee1f520f5eaebd29bebd782af1",
+  "reading": {
+    "en": {
+      "contribution": "The Lean target expresses the whole infinitude question by asking whether the natural exponents whose Mersenne numbers are prime form an infinite set. This also captures the equivalent requirement for a prime-producing exponent above every natural cutoff.",
+      "credit": "Eric W. Weisstein authored the cited MathWorld account. The first proposer and year of the infinitude conjecture remain unverified. Marin Mersenne's 1644 work records a finite-range assertion about exponents. Euclid gave the construction of even perfect numbers from Mersenne primes, and Euler proved the converse.",
+      "motivation": "The Euclid–Euler theorem gives a bijection between Mersenne primes and even perfect numbers. Settling whether the former are infinite also settles whether the latter are infinite.",
+      "statement": "For a nonnegative integer $p$, let $M_p=2^p-1$. A Mersenne prime is a prime number of this form. Are there infinitely many Mersenne primes? Equivalently, for every nonnegative integer $N$, is there an exponent $p>N$ for which $M_p$ is prime?",
+      "title": "Are there infinitely many Mersenne primes?"
+    },
+    "zh": {
+      "contribution": "Lean 目标询问使梅森数为素数的自然指数是否构成无限集合，完整表达了原题。这等价于对每个自然数 N，都存在一个大于 N 的指数，使对应的梅森数为素数。",
+      "credit": "埃里克·W. 魏斯坦撰写了所引的 MathWorld 条目。无穷性猜想的首提者和首提年份仍待考。马兰·梅森 1644 年的著作记载了有限指数范围内的断言。欧几里得给出了由梅森素数构造偶完全数的方法，欧拉证明了逆命题。",
+      "motivation": "欧几里得–欧拉定理给出梅森素数与偶完全数的一一对应。确定梅森素数是否有无穷多个，也就确定了偶完全数是否有无穷多个。",
+      "statement": "对非负整数 $p$，令 $M_p=2^p-1$。形如 $M_p$ 的素数称为梅森素数。梅森素数是否有无穷多个？等价地，对每个非负整数 $N$，是否都存在指数 $p>N$，使得 $M_p$ 为素数？",
+      "title": "梅森素数是否有无穷多个？"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-184752-BEF6-InfinitelyManyMersennePrimes",
+  "review_scope": {
+    "boundary_cases": "At p = 0 and p = 1 the formula gives 0 and 1, which fail the primality predicate. At p = 2 it gives 3, which is prime. At p = 11 it gives 2047, which is composite.",
+    "correspondence": {
+      "conclusion": "The target is a closed proposition asserting that the set of natural exponents producing Mersenne primes is infinite.",
+      "correspondence": "The map p ↦ 2 ^ p - 1 is strictly increasing and bijects the selected exponents with the Mersenne prime values. A subset of ℕ is infinite exactly when it contains an exponent above every natural cutoff.",
+      "definitions": "A Mersenne number at exponent p equals 2 ^ p - 1, and a Mersenne prime is a prime value of that expression. The Lean predicate applies Nat.Prime to this exact natural-number expression.",
+      "hypotheses": "The natural exponent p is the sole variable in the set comprehension. Primality of the value already implies primality of the exponent.",
+      "reviewer": "site-review-TuvcMZyH8s6T3bRsJjolSegwRBndDlIYyZ5XOdGWNoo",
+      "scope": "The frozen target covers the entire infinitude question recorded in the source. The finite historical list, searches for particular primes, and quantitative conjectures about their distribution concern distinct claims.",
+      "source_statement": "Weisstein records the conjecture in the sentence “It has been conjectured that there exist an infinite number of Mersenne primes.” Both frozen readings state the same question."
+    },
+    "dependencies": "The frozen target imports Mathlib and uses natural power, subtraction, Nat.Prime and Set.Infinite. The supplied Formal Conjectures file pinned to 9bc65daced6ad17f08f3fada894af359ce75c38b gives the corresponding open statement at lines 136–142 using its mersenne notation.",
+    "domains": "Exponents and cutoffs range over ℕ, and the formula and primality predicate are evaluated in ℕ.",
+    "nonvacuity": "Exponents 2 and 3 give the distinct primes 3 and 7. The target asks whether the same property recurs at arbitrarily large exponents.",
+    "preparer": "site-publication-a7eef956283a38ee1f520f5eaebd29bebd782af1",
+    "reviewer": "site-review-TuvcMZyH8s6T3bRsJjolSegwRBndDlIYyZ5XOdGWNoo",
+    "source_sha256": "65b7eb4f0b73e46f12495969f91aaf4e7d476a51cf3749d727a00b2714857ab6",
+    "target_digest": "a224f16776ba4a46a3dfda08d007f974c3f59179650c76424c1b21807220b32a"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Eric W. Weisstein"
+    ],
+    "locator": "MathWorld, “Mersenne Prime,” paragraph beginning “It has been conjectured that there exist an infinite number of Mersenne primes.”",
+    "path": "README.md",
+    "prior_credit": "Eric W. Weisstein authored the cited MathWorld account. The first proposer and the year of the conjecture are unverified. Marin Mersenne's 1644 preface records a separate claim about a finite range of exponents. The standard correspondence with even perfect numbers is due to Euclid and Euler.",
+    "revision": "a7eef956283a38ee1f520f5eaebd29bebd782af1",
+    "sha256": "65b7eb4f0b73e46f12495969f91aaf4e7d476a51cf3749d727a00b2714857ab6"
+  },
+  "source_digest": "65b7eb4f0b73e46f12495969f91aaf4e7d476a51cf3749d727a00b2714857ab6",
+  "sources": {
+    "README.md": {
+      "sha256": "65b7eb4f0b73e46f12495969f91aaf4e7d476a51cf3749d727a00b2714857ab6"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  Set.Infinite {p : ℕ | Nat.Prime (2 ^ p - 1)}\n",
+    "state": "preparing",
+    "target_digest": "a224f16776ba4a46a3dfda08d007f974c3f59179650c76424c1b21807220b32a"
+  },
+  "target_id": "proposition"
+}

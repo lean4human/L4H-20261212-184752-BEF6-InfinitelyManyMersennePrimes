@@ -24,6 +24,30 @@
           "value": "欧几里得–欧拉定理给出梅森素数与偶完全数之间的一一对应。证明或否证本命题也将回答偶完全数是否有无穷多个。"
         }
       },
+      "review": {
+        "boundary_cases": "At p = 0 and p = 1 the formula gives 0 and 1, which fail the primality predicate. At p = 2 it gives 3, which is prime. At p = 11 it gives 2047, which is composite.",
+        "correspondence": {
+          "conclusion": "The target is a closed proposition asserting that the set of natural exponents producing Mersenne primes is infinite.",
+          "correspondence": "The map p ↦ 2 ^ p - 1 is strictly increasing and bijects the selected exponents with the Mersenne prime values. A subset of ℕ is infinite exactly when it contains an exponent above every natural cutoff.",
+          "definitions": "A Mersenne number at exponent p equals 2 ^ p - 1, and a Mersenne prime is a prime value of that expression. The Lean predicate applies Nat.Prime to this exact natural-number expression.",
+          "hypotheses": "The natural exponent p is the sole variable in the set comprehension. Primality of the value already implies primality of the exponent.",
+          "reviewer": "site-review-TuvcMZyH8s6T3bRsJjolSegwRBndDlIYyZ5XOdGWNoo",
+          "scope": "The frozen target covers the entire infinitude question recorded in the source. The finite historical list, searches for particular primes, and quantitative conjectures about their distribution concern distinct claims.",
+          "source_statement": "Weisstein records the conjecture in the sentence “It has been conjectured that there exist an infinite number of Mersenne primes.” Both frozen readings state the same question."
+        },
+        "dependencies": "The frozen target imports Mathlib and uses natural power, subtraction, Nat.Prime and Set.Infinite. The supplied Formal Conjectures file pinned to 9bc65daced6ad17f08f3fada894af359ce75c38b gives the corresponding open statement at lines 136–142 using its mersenne notation.",
+        "domains": "Exponents and cutoffs range over ℕ, and the formula and primality predicate are evaluated in ℕ.",
+        "evidence": {
+          "audit_sha256": "11b243e7f3bc263e47e176fa13d0299f633b46da0dbe87d54739c199bedad6f0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "758600ed969b9ac0baec487394283845bc25f99b22e9608ed9b9a31c60e126af"
+        },
+        "nonvacuity": "Exponents 2 and 3 give the distinct primes 3 and 7. The target asks whether the same property recurs at arbitrarily large exponents.",
+        "preparer": "site-publication-a7eef956283a38ee1f520f5eaebd29bebd782af1",
+        "reviewer": "site-review-TuvcMZyH8s6T3bRsJjolSegwRBndDlIYyZ5XOdGWNoo",
+        "source_sha256": "65b7eb4f0b73e46f12495969f91aaf4e7d476a51cf3749d727a00b2714857ab6",
+        "target_digest": "a224f16776ba4a46a3dfda08d007f974c3f59179650c76424c1b21807220b32a"
+      },
       "source": {
         "authors": [
           "Eric W. Weisstein"
@@ -34,7 +58,7 @@
         "revision": "a7eef956283a38ee1f520f5eaebd29bebd782af1",
         "sha256": "65b7eb4f0b73e46f12495969f91aaf4e7d476a51cf3749d727a00b2714857ab6"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a224f16776ba4a46a3dfda08d007f974c3f59179650c76424c1b21807220b32a"
     }
   }
